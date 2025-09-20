@@ -1,2 +1,7 @@
-# List-Sum-Calculator
-A simple Python program that calculates the sum of all elements in a list using a user-defined function.
+def sum(a):
+    sum=0
+    for i in a:
+        sum+=i
+    return sum
+a=[1,2,3,4,5]
+print(sum(a))
